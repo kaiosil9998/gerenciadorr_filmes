@@ -1,0 +1,58 @@
+### Teste de Health Check
+GET http://localhost:3000/
+###
+GET http://localhost:3000/usuarios
+###
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+ "nome": "Vinicius",
+ "senha": "12345"
+}
+###
+PUT http://localhost:3000/usuarios/4
+Content-Type: application/json
+
+{
+ "nome": "Marcos",
+ "senha": "leaf green"
+}
+###
+DELETE http://localhost:3000/usuarios/3
+
+--------------------------------------------
+
+### LISTAR FILMES
+GET http://localhost:3000/filmes
+
+###
+
+### CADASTRAR FILME
+POST http://localhost:3000/filmes
+Content-Type: application/json
+
+{
+  "titulo": "Interestelar",
+  "genero": "Ficção Científica",
+  "ano_lancamento": 2014,
+  "diretor": "Christopher Nolan"
+}
+
+###
+
+### EDITAR FILME
+PUT http://localhost:3000/filmes/1
+Content-Type: application/json
+
+{
+  "titulo": "Interestelar Editado",
+  "genero": "Sci-Fi",
+  "ano_lancamento": 2014,
+  "diretor": "Christopher Nolan"
+}
+
+###
+
+### DELETAR FILME
+DELETE http://localhost:3000/filmes/1
